@@ -9,3 +9,5 @@
 3. Задание deploy публикует артефакт на [GitHub Pages](https://karim-dz07.github.io/devops-docs/).
 
 Перед выпуском загляните в раздел [Эксплуатация](runbook.md).
+
+[Проверка ссылки](missing-page.md)
